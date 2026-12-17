@@ -9,6 +9,14 @@ Shows each poster's user ID next to their posts.
 - The poster's user ID appears under their rank on topic pages.
 - On/off switch: **ACP → General → Load settings → Display user id on topic pages**.
 
+## Screenshots
+
+<a href="docs/images/screenshots/useridviewtopic-viewtopic.png"><img src="docs/images/screenshots/useridviewtopic-viewtopic.png" alt="A post's profile column showing the poster's user ID" width="640" height="67"></a>
+
+<a href="docs/images/screenshots/useridviewtopic-acp-setting.png"><img src="docs/images/screenshots/useridviewtopic-acp-setting.png" alt="The Display user id on topic pages setting in ACP Load settings" width="640" height="109"></a>
+
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
+
 ## Requirements
 
 - phpBB 3.3.19 or later
